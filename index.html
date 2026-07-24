@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivashankar — Rule-Based Weekly Swing Trading on the Nifty 500</title>
+<meta name="description" content="Learn rule-based weekly swing trading on the Nifty 500 with Point & Figure charting and the Structural Strength Score system. P&F charting course by Shivashankar, Chennai.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="canonical" href="https://simplyshivaa.github.io/Shivashankar/">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shivashankar — Rule-Based Weekly Swing Trading">
+<meta property="og:description" content="Weekly swing trading on the Nifty 500 using Point & Figure charting and the Structural Strength Score system. Learn the method, follow the ideas, take the course.">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/simplyshivaa/Shivashankar@main/assets/og-image.png">
+<meta property="og:url" content="https://simplyshivaa.github.io/Shivashankar/">
+<meta property="og:site_name" content="Shivashankar">
+<meta property="og:locale" content="en_IN">
+
+<!-- Twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shivashankar — Rule-Based Weekly Swing Trading">
+<meta name="twitter:description" content="Weekly swing trading on the Nifty 500 using Point & Figure charting and the Structural Strength Score system.">
+<meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/simplyshivaa/Shivashankar@main/assets/og-image.png">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f1b2d'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='38' font-weight='700' fill='%23e0bd6b' text-anchor='middle'%3EX%3C/text%3E%3C/svg%3E">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Shivashankar",
+  "description": "Rule-based weekly swing trading education on the Nifty 500, using Point & Figure charting and the Structural Strength Score system.",
+  "url": "https://simplyshivaa.github.io/Shivashankar/",
+  "email": "learnpnf.shiva@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Chennai",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://in.tradingview.com/u/RShivashankar/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Point & Figure Charting for Weekly Swing Traders",
+  "description": "A self-paced course covering Point & Figure construction, box size and reversal logic, and a weekly screening workflow across the Nifty 500.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Shivashankar",
+    "sameAs": "https://simplyshivaa.github.io/Shivashankar/"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12202f;
+    --paper:#ece3d0;
+    --paper-line: #d8cbaa;
+    --navy:#0f1b2d;
+    --navy-2:#182a41;
+    --gold:#c89b3c;
+    --gold-soft:#e0bd6b;
+    --maroon:#8b3a3a;
+    --white:#f7f4ec;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  section, header.hero{ scroll-margin-top:64px; }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', Arial, sans-serif;
+    line-height:1.55;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  h1,h2,h3{font-family:'Fraunces', Georgia, serif; font-weight:600; letter-spacing:-0.01em;}
+  .mono{font-family:'IBM Plex Mono', monospace;}
+
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+
+  .wrap{max-width:1120px; margin:0 auto; padding:0 28px;}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    background:rgba(236,227,208,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--paper-line);
+  }
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
+  .brand{font-family:'Fraunces',serif; font-weight:700; font-size:1.15rem; letter-spacing:-0.02em;}
+  .brand span{color:var(--gold);}
+  .navlinks{display:flex; gap:28px; font-size:0.85rem; letter-spacing:0.04em; text-transform:uppercase;}
+  .navlinks a{opacity:0.75; transition:opacity 0.2s;}
+  .navlinks a:hover{opacity:1;}
+  .nav-cta{
+    background:var(--navy); color:var(--white); padding:9px 18px;
+    border-radius:2px; font-size:0.82rem; letter-spacing:0.03em; text-transform:uppercase;
+  }
+  @media(max-width:720px){ .navlinks{display:none;} }
+
+  /* ---------- HERO ---------- */
+  header.hero{
+    position:relative;
+    padding:150px 0 90px;
+    background:var(--navy);
+    color:var(--white);
+    overflow:hidden;
+  }
+  .pf-field{
+    position:absolute; inset:0; opacity:0.16;
+    display:grid; grid-template-columns:repeat(24,1fr); grid-auto-rows:26px;
+    pointer-events:none;
+  }
+  .pf-field div{
+    display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono',monospace; font-size:15px; font-weight:600;
+  }
+  .pf-x{color:var(--gold-soft);}
+  .pf-o{color:var(--maroon);}
+
+  .hero-inner{position:relative; z-index:2;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--gold-soft); margin-bottom:22px;
+  }
+  .eyebrow::before{content:"X O X O"; letter-spacing:4px; opacity:0.8;}
+  h1.headline{
+    font-size:clamp(2.6rem, 6vw, 4.6rem);
+    line-height:1.04;
+    max-width:820px;
+    color:var(--white);
+  }
+  h1.headline em{
+    font-style:normal; color:var(--gold-soft);
+  }
+  .sub{
+    max-width:560px; margin-top:22px; font-size:1.08rem; color:#cdd6e0;
+  }
+  .hero-ctas{margin-top:38px; display:flex; gap:16px; flex-wrap:wrap;}
+  .btn{
+    display:inline-block; padding:14px 26px; font-size:0.9rem;
+    letter-spacing:0.03em; text-transform:uppercase; border-radius:2px;
+    transition:transform 0.15s ease, background 0.15s ease;
+  }
+  .btn-primary{background:var(--gold); color:var(--navy); font-weight:600;}
+  .btn-primary:hover{background:var(--gold-soft); transform:translateY(-1px);}
+  .btn-ghost{border:1px solid rgba(247,244,236,0.35); color:var(--white);}
+  .btn-ghost:hover{background:rgba(247,244,236,0.08);}
+
+  /* ---------- STATS BAR ---------- */
+  .stats{
+    background:var(--gold); color:var(--navy);
+  }
+  .stats .wrap{
+    display:grid; grid-template-columns:repeat(4,1fr);
+    padding:26px 28px;
+  }
+  .stat{
+    text-align:center; border-left:1px solid rgba(15,27,45,0.25); padding:0 12px;
+  }
+  .stat:first-child{border-left:none;}
+  .stat .num{font-family:'IBM Plex Mono',monospace; font-size:1.7rem; font-weight:700;}
+  .stat .label{font-size:0.75rem; letter-spacing:0.05em; text-transform:uppercase; margin-top:4px; opacity:0.85;}
+  @media(max-width:720px){ .stats .wrap{grid-template-columns:repeat(2,1fr); row-gap:20px;} .stat:nth-child(3){border-left:none;} }
+
+  /* ---------- TRUST BAND ---------- */
+  .trust-band{ background:var(--paper); padding:36px 0; }
+  .trust-card{
+    display:flex; gap:20px; align-items:flex-start; background:var(--white);
+    border:1px solid var(--paper-line); border-left:4px solid #2f6b46; border-radius:2px; padding:26px 28px;
+  }
+  .trust-icon{
+    flex:none; width:34px; height:34px; border-radius:50%; background:#2f6b46; color:var(--white);
+    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.1rem;
+  }
+  .trust-card h3{ font-size:1.05rem; margin-bottom:8px; color:var(--ink); }
+  .trust-card p{ font-size:0.9rem; color:#3c4a58; line-height:1.6; }
+  .trust-card a{ color:var(--maroon); font-weight:600; text-decoration:underline; }
+  @media(max-width:600px){ .trust-card{ flex-direction:column; gap:12px; } }
+
+  /* ---------- SUITABILITY BAND ---------- */
+  .suit-band{ background:var(--paper); padding:0 0 36px; }
+  .suit-grid{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .suit-card{
+    background:var(--white); border:1px solid var(--paper-line); border-radius:2px; padding:26px 28px;
+  }
+  .suit-head{
+    display:flex; align-items:center; gap:10px; font-family:'Fraunces',serif; font-weight:600;
+    font-size:1.1rem; color:var(--ink); margin-bottom:16px;
+  }
+  .suit-icon{ font-size:1.2rem; }
+  .suit-card ul{ list-style:none; display:flex; flex-direction:column; gap:12px; }
+  .suit-card li{
+    font-size:0.9rem; color:#3c4a58; line-height:1.5; padding-left:18px; position:relative;
+  }
+  .suit-card li::before{
+    content:"•"; position:absolute; left:0; color:var(--maroon); font-weight:700;
+  }
+  .suit-card li strong{ color:var(--maroon); font-weight:600; }
+  @media(max-width:720px){ .suit-grid{grid-template-columns:1fr;} }
+
+  /* ---------- INSIGHTS ---------- */
+  .insights-grid{
+    margin-top:48px; display:grid; grid-template-columns:repeat(3,1fr); gap:24px;
+  }
+  .insight-card{
+    display:block; background:var(--white); border:1px solid var(--paper-line);
+    border-radius:2px; padding:26px; transition:transform 0.15s ease, border-color 0.15s ease;
+  }
+  a.insight-card:hover{ transform:translateY(-2px); border-color:var(--gold); }
+  .insight-tag{
+    display:inline-block; font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--maroon); margin-bottom:12px;
+  }
+  .insight-card h4{ font-family:'Fraunces',serif; font-size:1.1rem; margin-bottom:10px; color:var(--ink); line-height:1.3; }
+  .insight-card p{ font-size:0.88rem; color:#5b6773; margin-bottom:14px; }
+  .insight-read{ font-size:0.8rem; font-weight:600; color:var(--maroon); }
+  .insight-card--empty{ background:#f2ece0; }
+  .insight-card--empty .insight-tag{ color:#9aa2a8; }
+  .insight-card--empty h4{ color:#8b939c; }
+  .insight-card--empty p{ color:#9aa2a8; }
+  @media(max-width:820px){ .insights-grid{grid-template-columns:1fr;} }
+
+  /* ---------- ARTICLE (inline expand) ---------- */
+  .insight-card{ cursor:pointer; }
+  .article-full{
+    display:none; margin-top:40px; padding:36px; background:var(--white);
+    border:1px solid var(--paper-line); border-radius:2px; max-width:720px;
+  }
+  .article-full.open{ display:block; }
+  .article-full h3{ font-size:1.5rem; margin-bottom:18px; }
+  .article-full h4{ font-size:1.15rem; margin:26px 0 10px; }
+  .article-full p{ font-size:1rem; color:#2a3844; margin-bottom:14px; }
+  .article-callout{
+    background:var(--navy); color:var(--white); padding:22px 24px; border-radius:2px; margin:24px 0;
+  }
+  .article-callout p{ color:#cdd6e0; margin-bottom:0; }
+  .article-callout a{ color:var(--gold-soft); font-weight:600; text-decoration:underline; }
+
+  /* ---------- FACTS ---------- */
+  .facts-grid{
+    margin-top:44px; display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
+  }
+  .fact-card{
+    background:var(--white); border:1px solid var(--paper-line); border-radius:2px; padding:22px;
+    position:relative;
+  }
+  .fact-num{
+    display:block; font-size:0.72rem; color:var(--gold); font-weight:700; margin-bottom:10px; letter-spacing:0.05em;
+  }
+  .fact-card h5{ font-family:'Fraunces',serif; font-size:1rem; margin-bottom:8px; color:var(--ink); }
+  .fact-card p{ font-size:0.86rem; color:#3c4a58; line-height:1.5; }
+  @media(max-width:900px){ .facts-grid{grid-template-columns:1fr 1fr;} }
+  @media(max-width:600px){ .facts-grid{grid-template-columns:1fr;} }
+
+  /* ---------- CALCULATORS ---------- */
+  .calc-tabs{ display:flex; gap:10px; margin:40px 0 0; border-bottom:1px solid var(--paper-line); }
+  .calc-tab-btn{
+    padding:12px 20px; font-size:0.9rem; font-weight:600; color:#6b7581; cursor:pointer;
+    border-bottom:2px solid transparent; background:none; border-top:none; border-left:none; border-right:none;
+    font-family:'IBM Plex Sans',sans-serif;
+  }
+  .calc-tab-btn.active{ color:var(--maroon); border-bottom-color:var(--maroon); }
+  .calc-panel{ display:none; padding-top:32px; }
+  .calc-panel.active{ display:block; }
+  .calc-grid{ display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
+  @media(max-width:720px){ .calc-grid{grid-template-columns:1fr;} }
+  .calc-field{ margin-bottom:22px; }
+  .calc-field label{ display:flex; justify-content:space-between; font-size:0.88rem; font-weight:600; margin-bottom:8px; }
+  .calc-field label .val{ font-family:'IBM Plex Mono',monospace; color:var(--maroon); }
+  .calc-field input[type="range"]{ width:100%; accent-color:var(--maroon); }
+  .calc-result{ background:var(--navy); color:var(--white); padding:30px; border-radius:2px; }
+  .calc-result .mono{ font-size:0.75rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--gold-soft); }
+  .calc-result-row{
+    display:flex; justify-content:space-between; align-items:baseline;
+    padding:14px 0; border-top:1px solid rgba(247,244,236,0.15);
+  }
+  .calc-result-row:first-of-type{ border-top:none; padding-top:18px; }
+  .calc-result-row span:first-child{ font-size:0.88rem; color:#cdd6e0; }
+  .calc-result-row .amount{ font-family:'IBM Plex Mono',monospace; font-size:1.05rem; font-weight:600; }
+  .calc-result-row.total .amount{ color:var(--gold-soft); font-size:1.3rem; }
+  .calc-note{ margin-top:18px; font-size:0.78rem; color:#8fa0ac; line-height:1.5; }
+  .swp-warning{
+    margin-top:16px; padding:12px 14px; background:rgba(139,58,58,0.25); border-radius:2px;
+    font-size:0.82rem; color:#f2d5d5;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-list{ margin-top:44px; max-width:720px; }
+  .faq-item{ border-bottom:1px solid var(--paper-line); }
+  .faq-question{
+    width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px;
+    padding:20px 4px; background:none; border:none; cursor:pointer; text-align:left;
+    font-family:'Fraunces',serif; font-size:1.05rem; color:var(--ink); font-weight:600;
+  }
+  .faq-icon{
+    flex:none; width:26px; height:26px; border-radius:50%; background:var(--paper);
+    border:1px solid var(--paper-line); display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono',monospace; font-size:1rem; color:var(--maroon); transition:transform 0.2s ease;
+  }
+  .faq-item.open .faq-icon{ transform:rotate(45deg); }
+  .faq-answer{ max-height:0; overflow:hidden; transition:max-height 0.25s ease; }
+  .faq-item.open .faq-answer{ max-height:300px; }
+  .faq-answer p{ padding:0 4px 20px; font-size:0.95rem; color:#3c4a58; line-height:1.6; }
+  .faq-answer a{ color:var(--maroon); font-weight:600; text-decoration:underline; }
+
+  /* ---------- CURRICULUM ---------- */
+  .curriculum{ margin-top:60px; }
+  .curriculum-title{ font-size:1.5rem; margin-bottom:8px; }
+  .curriculum-intro{ font-size:0.9rem; color:#6b7581; margin-bottom:28px; }
+  .curriculum-list{ max-width:820px; }
+  .curr-item{ border-bottom:1px solid var(--paper-line); }
+  .curr-question{
+    width:100%; display:flex; justify-content:space-between; align-items:center; gap:16px;
+    padding:18px 4px; background:none; border:none; cursor:pointer; text-align:left;
+    font-family:'Fraunces',serif; font-size:0.98rem; color:var(--ink); font-weight:600;
+  }
+  .curr-icon{
+    flex:none; width:24px; height:24px; border-radius:50%; background:var(--paper);
+    border:1px solid var(--paper-line); display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono',monospace; font-size:0.95rem; color:var(--maroon); transition:transform 0.2s ease;
+  }
+  .curr-item.open .curr-icon{ transform:rotate(45deg); }
+  .curr-answer{ max-height:0; overflow:hidden; transition:max-height 0.25s ease; }
+  .curr-item.open .curr-answer{ max-height:200px; }
+  .curr-answer p{ padding:0 4px 18px; font-size:0.9rem; color:#3c4a58; line-height:1.6; }
+
+  /* ---------- SECTION SCAFFOLD ---------- */
+  section{padding:90px 0;}
+  .section-tag{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.12em;
+    text-transform:uppercase; color:var(--maroon); margin-bottom:14px;
+  }
+  h2.section-title{font-size:clamp(1.8rem,3.4vw,2.6rem); max-width:640px;}
+  .section-intro{max-width:620px; margin-top:16px; color:#3c4a58; font-size:1.02rem;}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{
+    display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; margin-top:48px; align-items:start;
+  }
+  .about-card{
+    background:var(--navy); color:var(--white); padding:34px; border-radius:2px;
+    position:relative;
+  }
+  .about-card .mono{font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-soft);}
+  .about-card h3{font-size:1.6rem; margin-top:10px; color:var(--white);}
+  .about-card p{margin-top:14px; color:#cdd6e0; font-size:0.95rem;}
+  .about-facts{list-style:none; margin-top:22px; display:flex; flex-direction:column; gap:10px;}
+  .about-facts li{
+    display:flex; justify-content:space-between; font-size:0.85rem;
+    border-top:1px solid rgba(247,244,236,0.15); padding-top:10px;
+  }
+  .about-facts li span:last-child{font-family:'IBM Plex Mono',monospace; color:var(--gold-soft);}
+  .about-body p{margin-bottom:18px; font-size:1.02rem; color:#2a3844;}
+  @media(max-width:820px){ .about-grid{grid-template-columns:1fr;} }
+
+  /* ---------- IDEAS ---------- */
+  .ideas-grid{
+    margin-top:48px; display:grid; grid-template-columns:repeat(2,1fr); gap:24px;
+  }
+  .idea-card{
+    display:block; background:var(--white); border:1px solid var(--paper-line);
+    border-radius:2px; overflow:hidden; transition:transform 0.15s ease, border-color 0.15s ease;
+  }
+  a.idea-card:hover{ transform:translateY(-2px); border-color:var(--gold); }
+  .idea-thumb{
+    height:140px; background:var(--navy);
+    display:flex; align-items:center; justify-content:space-between;
+    padding:22px 24px; position:relative;
+  }
+  .idea-thumb::before{
+    content:"X X O X O O X"; position:absolute; inset:0; display:flex; align-items:center;
+    justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:1.4rem;
+    letter-spacing:10px; color:rgba(224,189,107,0.12); overflow:hidden; white-space:nowrap;
+  }
+  .idea-ticker{
+    position:relative; z-index:1; color:var(--gold-soft); font-size:1rem; font-weight:600; letter-spacing:0.04em;
+  }
+  .idea-arrow{ position:relative; z-index:1; color:var(--white); font-size:1.3rem; }
+  .idea-thumb--empty{
+    background:#f2ece0; color:#9aa2a8; font-size:0.8rem; letter-spacing:0.05em;
+    text-transform:uppercase; justify-content:center;
+  }
+  .idea-thumb--empty::before{ content:none; }
+  .idea-card--empty{ cursor:default; }
+  .idea-caption{ padding:16px 18px; border-top:1px solid var(--paper-line); }
+  .idea-caption h4{ font-size:1rem; margin-bottom:6px; color:var(--ink); }
+  .idea-date{ font-size:0.78rem; color:var(--maroon); letter-spacing:0.04em; font-weight:600; }
+  .idea-card--empty .idea-date{ color:#6b7581; font-weight:500; }
+  .ideas-link{
+    display:inline-block; margin-top:28px; font-size:0.9rem; font-weight:600;
+    color:var(--maroon); border-bottom:1px solid var(--maroon); padding-bottom:2px;
+  }
+  @media(max-width:720px){ .ideas-grid{grid-template-columns:1fr;} }
+
+  /* ---------- METHOD / COLUMNS AS P&F ---------- */
+  .method{background:var(--navy); color:var(--white);}
+  .method .section-tag{color:var(--gold-soft);}
+  .method .section-intro{color:#b9c3ce;}
+  .col-track{
+    margin-top:56px; display:grid; grid-template-columns:repeat(3,1fr); gap:0;
+    border:1px solid rgba(247,244,236,0.15);
+  }
+  .col{
+    padding:32px 26px; border-right:1px solid rgba(247,244,236,0.15);
+  }
+  .col:last-child{border-right:none;}
+  .col-mark{
+    font-family:'IBM Plex Mono',monospace; font-size:1.4rem; font-weight:700; margin-bottom:16px;
+  }
+  .col-mark.x{color:var(--gold-soft);}
+  .col-mark.o{color:var(--maroon);}
+  .col h4{font-family:'Fraunces',serif; font-size:1.2rem; margin-bottom:10px; color:var(--white);}
+  .col p{font-size:0.92rem; color:#b9c3ce;}
+  @media(max-width:820px){ .col-track{grid-template-columns:1fr;} .col{border-right:none; border-bottom:1px solid rgba(247,244,236,0.15);} }
+
+  /* ---------- COURSE ---------- */
+  .course{
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:50px; margin-top:48px; align-items:stretch;
+  }
+  .course-copy h3{font-size:1.7rem; margin-bottom:14px;}
+  .course-copy p{color:#3c4a58; margin-bottom:16px;}
+  .course-list{list-style:none; margin-top:20px; display:flex; flex-direction:column; gap:12px;}
+  .course-list li{display:flex; gap:12px; font-size:0.96rem; align-items:flex-start;}
+  .wealth-note{
+    margin-top:24px; padding:18px 20px; background:var(--white); border:1px solid var(--paper-line);
+    border-left:3px solid var(--gold); border-radius:2px;
+  }
+  .wealth-note p{ font-size:0.9rem; color:#3c4a58; margin:0; }
+  .wealth-note strong{ color:var(--ink); }
+  .tick{
+    flex:none; width:20px; height:20px; border-radius:50%;
+    background:var(--navy); color:var(--gold-soft); font-family:'IBM Plex Mono',monospace;
+    font-size:0.72rem; display:flex; align-items:center; justify-content:center; margin-top:2px;
+  }
+  .price-card{
+    background:var(--white); border:1px solid var(--paper-line); padding:34px; border-radius:2px;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .price-card .mono{font-size:0.78rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--maroon);}
+  .price-card h4{font-size:1.4rem; margin-top:10px;}
+  .price-row{ display:flex; align-items:center; gap:10px; margin-top:14px; }
+  .price-original{
+    font-family:'IBM Plex Mono',monospace; font-size:1.15rem; color:#8b939c;
+    text-decoration:line-through; text-decoration-color:var(--maroon); text-decoration-thickness:1.5px;
+  }
+  .price-discount-badge{
+    background:var(--maroon); color:var(--white); font-size:0.72rem; font-weight:700;
+    padding:3px 9px; border-radius:20px; letter-spacing:0.03em;
+  }
+  .price-tag{
+    margin-top:6px; font-family:'IBM Plex Mono',monospace; font-size:2rem; font-weight:700; color:var(--navy);
+  }
+  .price-tag-note{
+    display:inline-block; margin-left:8px; font-size:0.78rem; font-weight:500; color:#6b7581; letter-spacing:0.03em;
+  }
+  .price-inclusive{ margin-top:8px; font-size:0.82rem; color:#6b7581; }
+  .trust-badges{
+    display:flex; flex-wrap:wrap; gap:8px 16px; justify-content:center;
+    margin-top:12px; font-size:0.76rem; color:#6b7581;
+  }
+  .after-payment{
+    margin-top:22px; padding-top:18px; border-top:1px solid var(--paper-line);
+  }
+  .after-payment > .mono{ font-size:0.78rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--maroon); }
+  .after-payment ol{ margin:12px 0 0; padding-left:20px; }
+  .after-payment li{ font-size:0.85rem; color:#3c4a58; margin-bottom:8px; line-height:1.5; }
+  .after-payment a{ color:var(--maroon); font-weight:600; text-decoration:underline; }
+  .price-card ul{list-style:none; margin-top:20px; display:flex; flex-direction:column; gap:10px; font-size:0.9rem;}
+  .price-card ul li::before{content:"— "; color:var(--gold);}
+  .price-card .btn{margin-top:26px; text-align:center; background:var(--navy); color:var(--white);}
+  .price-card .btn:hover{background:var(--navy-2);}
+  .price-card .btn-secondary{
+    margin-top:12px; background:transparent; color:var(--navy);
+    border:1px solid var(--paper-line); font-weight:500;
+  }
+  .price-card .btn-secondary:hover{background:var(--paper);}
+  .delivery-note{
+    margin-top:14px; font-size:0.8rem; color:#6b7581; line-height:1.5; text-align:center;
+  }
+  @media(max-width:820px){ .course{grid-template-columns:1fr;} }
+
+  /* ---------- WHO IT'S FOR ---------- */
+  .fit{background:var(--white);}
+  /* ---------- FREE BASICS ---------- */
+  .basics-grid{
+    margin-top:44px; display:grid; grid-template-columns:1fr 1fr; gap:24px;
+  }
+  .basics-card{
+    background:var(--white); border:1px solid var(--paper-line); border-radius:2px; padding:28px;
+  }
+  .basics-tag{
+    display:inline-block; font-size:0.72rem; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--maroon); margin-bottom:12px;
+  }
+  .basics-card h3{ font-size:1.25rem; margin-bottom:12px; }
+  .basics-card p{ font-size:0.92rem; color:#3c4a58; line-height:1.6; margin-bottom:14px; }
+  .basics-link-group{ display:flex; flex-direction:column; gap:8px; margin-top:6px; }
+  .basics-link{
+    display:inline-block; font-size:0.85rem; font-weight:600; color:var(--maroon);
+    border-bottom:1px solid var(--maroon); padding-bottom:1px; width:fit-content;
+  }
+  .basics-callout{
+    margin-top:32px; background:var(--navy); color:var(--white); padding:28px 30px;
+    border-radius:2px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px;
+  }
+  .basics-callout p{ color:#cdd6e0; font-size:0.95rem; margin:0; max-width:600px; }
+  .basics-callout em{ color:var(--gold-soft); font-style:normal; font-weight:600; }
+  .basics-cta{
+    flex:none; background:var(--gold); color:var(--navy); font-weight:600; font-size:0.88rem;
+    padding:10px 20px; border-radius:2px; white-space:nowrap;
+  }
+  @media(max-width:820px){ .basics-grid{grid-template-columns:1fr;} }
+
+  .fit-grid{display:grid; grid-template-columns:1fr 1fr; gap:2px; margin-top:48px; border:1px solid var(--paper-line);}
+  .fit-col{padding:30px; background:var(--white);}
+  .fit-col.no{background:#f2ece0;}
+  .fit-col h4{font-family:'IBM Plex Mono',monospace; font-size:0.85rem; letter-spacing:0.06em; text-transform:uppercase; margin-bottom:16px;}
+  .fit-col.yes h4{color:#2f6b46;}
+  .fit-col.no h4{color:var(--maroon);}
+  .fit-col ul{list-style:none; display:flex; flex-direction:column; gap:10px; font-size:0.94rem; color:#2a3844;}
+  @media(max-width:720px){ .fit-grid{grid-template-columns:1fr;} }
+
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--navy); color:var(--white); text-align:center;}
+  .contact h2{color:var(--white); max-width:640px; margin:0 auto;}
+  .contact .section-intro{color:#b9c3ce; margin:16px auto 0; text-align:center;}
+  .direct-email{margin-top:10px; text-align:center; font-size:0.95rem; color:#b9c3ce;}
+  .direct-email a{color:var(--gold-soft); text-decoration:underline; text-underline-offset:3px;}
+  .contact-form{
+    max-width:480px; margin:40px auto 0; display:flex; flex-direction:column; gap:14px; text-align:left;
+  }
+  .contact-form input, .contact-form textarea{
+    background:var(--navy-2); border:1px solid rgba(247,244,236,0.2); color:var(--white);
+    padding:14px 16px; font-family:'IBM Plex Sans',sans-serif; font-size:0.95rem; border-radius:2px;
+  }
+  .contact-form input:focus, .contact-form textarea:focus{
+    outline:2px solid var(--gold-soft); outline-offset:1px;
+  }
+  .contact-form button{
+    background:var(--gold); color:var(--navy); border:none; padding:14px; font-weight:600;
+    text-transform:uppercase; letter-spacing:0.03em; font-size:0.9rem; border-radius:2px; cursor:pointer;
+  }
+  .contact-form button:hover{background:var(--gold-soft);}
+  .form-note{font-size:0.8rem; color:#8fa0ac; margin-top:10px;}
+
+  /* ---------- FOOTER ---------- */
+  /* ---------- FLOATING ASK BUTTON ---------- */
+  .float-ask{
+    position:fixed; bottom:24px; right:24px; z-index:70;
+    display:flex; flex-direction:column; align-items:flex-end; gap:12px;
+  }
+  .float-ask-btn{
+    width:56px; height:56px; border-radius:50%; background:var(--maroon); color:var(--white);
+    border:none; cursor:pointer; box-shadow:0 4px 16px rgba(15,27,45,0.25);
+    display:flex; align-items:center; justify-content:center; transition:transform 0.15s ease, background 0.15s ease;
+  }
+  .float-ask-btn:hover{ background:var(--navy); transform:scale(1.05); }
+  .float-ask-btn-icon{ font-family:'Fraunces',serif; font-size:1.5rem; font-weight:700; }
+  .float-ask-menu{
+    display:none; flex-direction:column; gap:6px; background:var(--white);
+    border:1px solid var(--paper-line); border-radius:6px; padding:8px;
+    box-shadow:0 8px 24px rgba(15,27,45,0.18); min-width:190px;
+  }
+  .float-ask-menu.open{ display:flex; }
+  .float-ask-item{
+    display:flex; align-items:center; gap:10px; padding:10px 12px; border-radius:4px;
+    font-size:0.88rem; color:var(--ink); font-weight:500;
+  }
+  .float-ask-item:hover{ background:var(--paper); }
+  .float-ask-icon{
+    flex:none; width:24px; height:24px; border-radius:50%; background:var(--paper);
+    display:flex; align-items:center; justify-content:center; font-size:0.85rem; color:var(--maroon);
+  }
+  @media(max-width:600px){ .float-ask{ bottom:18px; right:18px; } }
+
+  footer{background:var(--paper); padding:40px 0 30px; border-top:1px solid var(--paper-line);}
+  .footer-inner{display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; font-size:0.82rem; color:#5b6773;}
+  .disclaimer{
+    max-width:1120px; margin:0 auto 24px; padding:0 28px; font-size:0.78rem; color:#6b7581; line-height:1.6;
+  }
+
+  /* ---------- PRIVACY MODAL ---------- */
+  .privacy-modal{
+    display:none; position:fixed; inset:0; z-index:100; background:rgba(15,27,45,0.7);
+    align-items:center; justify-content:center; padding:24px;
+  }
+  .privacy-modal.open{ display:flex; }
+  .privacy-modal-inner{
+    background:var(--white); max-width:640px; width:100%; max-height:85vh; overflow-y:auto;
+    padding:40px; border-radius:4px; position:relative;
+  }
+  .privacy-modal-inner h2{ font-size:1.6rem; margin-bottom:6px; }
+  .privacy-updated{ font-size:0.8rem; color:#8b939c; margin-bottom:24px; }
+  .privacy-modal-inner h4{ font-family:'Fraunces',serif; font-size:1.02rem; margin:22px 0 8px; color:var(--ink); }
+  .privacy-modal-inner p{ font-size:0.9rem; color:#3c4a58; line-height:1.6; }
+  .privacy-modal-inner a{ color:var(--maroon); font-weight:600; text-decoration:underline; }
+  .privacy-close{
+    position:absolute; top:16px; right:16px; background:var(--paper); border:1px solid var(--paper-line);
+    width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:0.9rem; color:var(--ink);
+  }
+  .privacy-close:hover{ background:var(--gold-soft); }
+  @media(max-width:600px){ .privacy-modal-inner{ padding:28px 22px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Shiva<span>shankar</span></div>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#method">Method</a>
+      <a href="#basics">Free Basics</a>
+      <a href="#course">Course</a>
+      <a href="#insights">Insights</a>
+      <a href="#facts">Facts</a>
+      <a href="#calculators">Calculators</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#course" class="nav-cta">Enroll</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="pf-field" id="pfField"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow">Weekly swing trading · Nifty 500</div>
+    <h1 class="headline">Trade the <em>close</em>, not the <em>noise</em>.</h1>
+    <p class="sub">I'm Shivashankar — Chennai-based swing trader and educator. I teach a rule-based system built on Point &amp; Figure charting and confirmed weekly closes, so you can screen the Nifty 500 without staring at charts all day.</p>
+    <div class="hero-ctas">
+      <a href="#course" class="btn btn-primary">See the P&amp;F Course</a>
+      <a href="#method" class="btn btn-ghost">How the method works</a>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><div class="num">500</div><div class="label">Stocks screened weekly</div></div>
+    <div class="stat"><div class="num">1W</div><div class="label">Signal timeframe</div></div>
+    <div class="stat"><div class="num">70</div><div class="label">SSS entry/exit threshold</div></div>
+    <div class="stat"><div class="num">Fri</div><div class="label">Signals confirm on close</div></div>
+  </div>
+</div>
+
+<section class="trust-band">
+  <div class="wrap">
+    <div class="trust-card">
+      <span class="trust-icon">✓</span>
+      <div>
+        <h3>Not a scam. Not phishing. Not stock tips.</h3>
+        <p>This is a genuine, self-funded educational website — no card details are ever asked for outside of the secure Razorpay checkout, and there are no random "buy this stock now" messages here. My motto is simple: <strong>teach you to read charts and pick stocks on your own</strong> — not hand you picks to follow blindly. This is built for serious, self-motivated learners who want a real skill, not a shortcut. If you have any doubt at all, email me directly at <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a> before enrolling — happy to answer anything.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="suit-band">
+  <div class="wrap">
+    <div class="suit-grid">
+      <div class="suit-card">
+        <div class="suit-head"><span class="suit-icon">🛡️</span> Risk Suitability</div>
+        <ul>
+          <li>Ideal for traders and investors with a <strong>moderate to high risk appetite</strong>.</li>
+          <li>Suited to both <strong>weekly swing trading</strong> and <strong>longer-term compounding</strong>, depending on your goals.</li>
+          <li>Not suitable for those seeking <strong>quick, guaranteed returns</strong> or ready-made stock tips.</li>
+          <li>Designed for people who want to <strong>learn the process and decide for themselves</strong>, not follow signals.</li>
+        </ul>
+      </div>
+      <div class="suit-card">
+        <div class="suit-head"><span class="suit-icon">🎯</span> Ideal For</div>
+        <ul>
+          <li>Working professionals &amp; business owners who want a <strong>structured, rule-based approach</strong>.</li>
+          <li>Beginners who want to <strong>learn to read charts properly</strong>, not just get tips.</li>
+          <li>Traders with some experience wanting a <strong>disciplined weekly process</strong>.</li>
+          <li>Long-term investors focused on <strong>wealth creation through their own decisions</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-tag">// Who's teaching</div>
+    <h2 class="section-title">A method built from my own screen, not a textbook.</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="mono">Trading desk</div>
+        <h3>Shivashankar</h3>
+        <p>Swing trader and educator based in Chennai, trading the Nifty 500 on the weekly timeframe with a rule-based screening process.</p>
+        <ul class="about-facts">
+          <li><span>Profession</span><span>Aviation (~20 yrs)</span></li>
+          <li><span>Markets since</span><span>2010</span></li>
+          <li><span>Signal type</span><span>SSS + P&amp;F</span></li>
+          <li><span>Confirmation</span><span>Friday close</span></li>
+        </ul>
+      </div>
+      <div class="about-body">
+        <p>I'm Shivashankar — by profession, I've spent almost two decades in the aviation sector. The markets came into my life separately, starting in 2010, and the way I approach them today has been shaped by years of trial, error, and gradually cutting away what didn't work.</p>
+        <p>I started where most people do — mutual funds, treating the market as something to invest in quietly and check on once in a while. Over time, that curiosity pulled me toward individual stocks, and I began reading charts through price action — trying to understand not just what a stock did, but why it moved the way it did.</p>
+        <p>Somewhere along that path, I came across Point &amp; Figure charting — a method that strips away time and daily noise entirely, plotting only genuine price reversals. I remember how different it felt: quieter, clearer, almost stubbornly indifferent to the day-to-day chatter that usually clouds a trader's judgment. That's what I still call it today — the noiseless chart.</p>
+        <p>My trading style since then has been a combination of two things: reading weekly price action for context, and Point &amp; Figure for structure. That combination eventually became the <strong>Structural Strength Score (SSS)</strong> — a composite 0–100 reading I built myself in Pine Script, combining market structure, trend alignment, and momentum into one number, firing only on confirmed Friday closes.</p>
+        <p>Everything I teach — the Point &amp; Figure course, the SSS system, the weekly screening workflow — comes from the process I still run on my own capital every week, refined over more than a decade of actually being in the market, not just studying it from the sidelines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ideas">
+  <div class="wrap">
+    <div class="section-tag">// From the desk</div>
+    <h2 class="section-title">Latest ideas</h2>
+    <p class="section-intro">Weekly reads I've published on TradingView, pasted in as they go live — same charts, same annotations, nothing re-typed.</p>
+
+    <!--
+      HOW TO ADD A NEW IDEA (no embed code needed)
+      1. Publish the idea on TradingView, then copy its page URL.
+      2. Duplicate one <div class="idea-card">...</div> block below.
+      3. Update the ticker tag, title, one-line summary, and the href in the link.
+      4. Keep the newest idea as the first card in the grid.
+    -->
+    <div class="ideas-grid" id="ideasGrid">
+      <a class="idea-card" href="https://in.tradingview.com/chart/AEGISLOG/NKkbkP0j-Aegis-Logistics-Bullish-View-Daily-Chart/" target="_blank" rel="noopener">
+        <div class="idea-thumb">
+          <span class="idea-ticker mono">AEGISLOG</span>
+          <span class="idea-arrow">↗</span>
+        </div>
+        <div class="idea-caption">
+          <h4>Aegis Logistics — Bullish View</h4>
+          <span class="idea-date mono">View on TradingView →</span>
+        </div>
+      </a>
+      <a class="idea-card" href="https://in.tradingview.com/chart/AUROPHARMA/rRXMx3u4-Aurobindo-Pharma-Ltd-Weekly-Chart-Analysis/" target="_blank" rel="noopener">
+        <div class="idea-thumb">
+          <span class="idea-ticker mono">AUROPHARMA</span>
+          <span class="idea-arrow">↗</span>
+        </div>
+        <div class="idea-caption">
+          <h4>Aurobindo Pharma — Weekly Chart Analysis</h4>
+          <span class="idea-date mono">View on TradingView →</span>
+        </div>
+      </a>
+    </div>
+
+    <a href="https://in.tradingview.com/u/RShivashankar/" class="ideas-link">See all ideas on TradingView →</a>
+  </div>
+</section>
+
+<section class="method" id="method">
+  <div class="wrap">
+    <div class="section-tag">// The stack</div>
+    <h2 class="section-title">Three columns, one decision.</h2>
+    <p class="section-intro">Point &amp; Figure charting strips out time and noise, leaving only price reversals. My method layers two more filters on top of that same discipline.</p>
+    <div class="col-track">
+      <div class="col">
+        <div class="col-mark x">X</div>
+        <h4>Structure</h4>
+        <p>Point &amp; Figure columns and pivot-based higher-highs / higher-lows tell you whether a stock is actually trending, independent of how noisy the daily candles look.</p>
+      </div>
+      <div class="col">
+        <div class="col-mark x">X</div>
+        <h4>Trend &amp; Momentum</h4>
+        <p>A stacked moving-average read confirms direction, and RSI confirms the stock has the momentum to follow through — both smoothed so single-week spikes don't trigger false signals.</p>
+      </div>
+      <div class="col">
+        <div class="col-mark o">O</div>
+        <h4>Confirmation</h4>
+        <p>Nothing fires until the weekly candle actually closes on Friday. No mid-week noise, no repainting — the score only updates on <code>barstate.isconfirmed</code>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="basics">
+  <div class="wrap">
+    <div class="section-tag">// Learn free, first</div>
+    <h2 class="section-title">Start with the basics — no cost, no signup</h2>
+    <p class="section-intro">Before any strategy, you need to actually read a chart. These fundamentals are free to learn — the course goes further, combining them into a full weekly system.</p>
+
+    <div class="basics-grid">
+      <div class="basics-card">
+        <span class="basics-tag mono">Foundation 1</span>
+        <h3>Candlestick Charts</h3>
+        <p>Every candle shows four numbers at a glance: open, high, low, close. The thick part is the <strong>body</strong> — the gap between open and close. The thin lines above and below are <strong>wicks</strong> — the extremes the price touched but didn't hold. A green/blue body means the close was higher than the open (bullish); red means the opposite (bearish).</p>
+        <p>Beyond single candles, patterns formed by two or three candles together — like an engulfing pattern or a morning star — hint at potential reversals. This is the alphabet of price action; almost everything else in charting builds on it.</p>
+        <a href="https://zerodha.com/varsity/chapter/understanding-candlestick-patterns/" target="_blank" rel="noopener" class="basics-link">Go deeper — free, via Zerodha Varsity →</a>
+      </div>
+
+      <div class="basics-card">
+        <span class="basics-tag mono">Foundation 2</span>
+        <h3>Point &amp; Figure Charts</h3>
+        <p>P&amp;F strips out time entirely — no daily candles, no gaps for weekends or quiet days. It only plots genuine price reversals as columns of <strong>X's</strong> (rising) and <strong>O's</strong> (falling). A new X or O only gets added once price moves a minimum amount, called the <strong>box size</strong> — and a new column only starts once price reverses by a set number of boxes.</p>
+        <p>The result is what I call the <em>noiseless chart</em> — you see genuine structure, not every small wiggle. It's why P&amp;F suits people who can't (or don't want to) stare at charts all day.</p>
+        <div class="basics-link-group">
+          <a href="https://www.youtube.com/watch?v=o_l7SNM1QhQ" target="_blank" rel="noopener" class="basics-link">Watch: P&amp;F explained by Prashant Shah →</a>
+          <a href="https://www.youtube.com/watch?v=snxW3d41xkg" target="_blank" rel="noopener" class="basics-link">Watch: Edelweiss on the "noiseless" P&amp;F chart →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="basics-callout">
+      <p>These basics teach you to <em>read</em> a chart. The course teaches you to <em>act</em> on one — combining P&amp;F structure with weekly price action and the Structural Strength Score to actually screen and time entries across the Nifty 500, every week, on your own.</p>
+      <a href="#course" class="basics-cta">See what the course adds →</a>
+    </div>
+  </div>
+</section>
+
+<section id="course">
+  <div class="wrap">
+    <div class="section-tag">// The course</div>
+    <h2 class="section-title">Point &amp; Figure + Price-Volume Breakout Trading</h2>
+    <div class="course">
+      <div class="course-copy">
+        <h3>Two ways to read the market, taught together.</h3>
+        <p>A complete, self-paced course covering Point &amp; Figure construction, box size and reversal logic, and how I combine P&amp;F structure with the SSS system to screen the Nifty 500 every week — plus price-volume breakout analysis, stock selection for long-term compounders, and practical trade planning, so you can approach the market from more than one angle.</p>
+        <ul class="course-list">
+          <li><span class="tick">✓</span>Full lesson book covering P&amp;F theory from first principles</li>
+          <li><span class="tick">✓</span>Quick-reference cheat sheet for box size, reversal counts, and patterns</li>
+          <li><span class="tick">✓</span>Practice worksheets to chart P&amp;F by hand before automating it</li>
+          <li><span class="tick">✓</span>Step-by-step TradingView setup guide</li>
+          <li><span class="tick">✓</span>Weekly screening workflow across the Nifty 500</li>
+          <li><span class="tick">✓</span>Price-volume breakout &amp; long-term stock selection training</li>
+          <li><span class="tick">✓</span>Live Q&amp;A access for your questions</li>
+          <li><span class="tick">✓</span>Help opening a trading &amp; demat account if you don't have one yet</li>
+        </ul>
+        <div class="wealth-note">
+          <p><strong>Set the right expectation:</strong> this isn't a get-rich-quick promise. It's a process for building wealth over time — whether through SIPs in stocks and mutual funds, or direct stock investing — using structure and discipline instead of guesswork.</p>
+        </div>
+      </div>
+      <div class="price-card">
+        <div>
+          <div class="mono">Self-paced</div>
+          <h4>Complete Trading &amp; Investing Course</h4>
+          <div class="price-row">
+            <span class="price-original">₹6,000</span>
+            <span class="price-discount-badge">50% OFF</span>
+          </div>
+          <div class="price-tag">₹2,999<span class="price-tag-note">one-time</span></div>
+          <p class="price-inclusive">Limited-time launch price — all-inclusive, no hidden fees.</p>
+          <ul>
+            <li>Lesson book (PDF)</li>
+            <li>Cheat sheet + worksheets</li>
+            <li>TradingView setup guide</li>
+            <li>Stock scanner link</li>
+            <li>Live Q&amp;A access</li>
+            <li>Lifetime access to updates</li>
+          </ul>
+        </div>
+        <a href="https://rzp.io/rzp/GaLaqbN" class="btn">Enroll &amp; pay now</a>
+        <div class="trust-badges">
+          <span>🔒 Secure payment via Razorpay</span>
+          <span>📧 Reply within 24 hours</span>
+        </div>
+        <a href="#contact" class="btn btn-secondary">Have a question first?</a>
+        <div class="after-payment">
+          <span class="mono">What happens after you pay</span>
+          <ol>
+            <li>You'll get an instant payment confirmation from Razorpay.</li>
+            <li>Within 24 hours, you'll receive an email with the lesson book, cheat sheet, worksheets, and TradingView setup guide.</li>
+            <li>Any question about access? Email <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a> directly.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="curriculum">
+      <h3 class="curriculum-title">Curriculum</h3>
+      <p class="curriculum-intro">Everything below is included in the ₹2,999 fee — no extra chapters locked behind a higher tier. I teach both Point &amp; Figure and price-volume based methods, so you get more than one lens to read the market.</p>
+      <div class="curriculum-list">
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 1 — Introduction: Two Ways to Read the Market</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Why I teach both Point &amp; Figure and price-volume analysis together, and how they complement rather than compete with each other.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 2 — Point &amp; Figure Basics &amp; Chart Construction</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>How P&amp;F strips out time and daily noise, how to set box size correctly, and how X's and O's actually get plotted.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 3 — Columns, Reversals &amp; Core P&amp;F Patterns</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Reversal counts, how a new column starts, and the handful of P&amp;F patterns that actually matter for weekly swing trading.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 4 — Understanding Price</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Reading raw price behavior — support, resistance, and how price reacts at key levels, independent of any indicator.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 5 — Understanding Volume</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Using volume to confirm or question a price move — why a breakout on weak volume deserves more caution than one.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 6 — Breakout &amp; Breakdown Structures</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Identifying genuine long-term breakout and breakdown structures, and separating them from false moves.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 7 — Long-Term Stock Selection</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>What separates a stock worth holding for years from one worth a quick trade — practical, criteria-based selection, not stock tips.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 8 — The Structural Strength Score (SSS) Explained</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>How the 0–100 SSS score combines market structure, trend alignment, and momentum into a single weekly reading.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 9 — Your Weekly Screening Workflow</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>The exact weekly routine to screen the Nifty 500 using TradingView, from Friday's close to Monday's watchlist.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 10 — Trade Plan Structure</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Building a written plan for every trade before you enter — entry, stop, target, and the condition that invalidates the idea.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 11 — Position Sizing Principles</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Sizing positions by risk percentage, not gut feeling — and why this matters more than the entry itself.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 12 — Understanding 1x vs 5x Stocks: The Real Difference</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>What actually separates a stock that doubles from one that compounds five times over — and why chasing the label alone is a mistake.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 13 — Entry &amp; Exit Discipline</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Rules for entering and exiting on confirmed signals only — avoiding the mid-week noise that derails most traders.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Chapter 14 — Putting It Together: Your Weekly Routine</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>A single, repeatable weekly checklist that ties P&amp;F, price-volume, and stock selection into one simple routine.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Bonus — TradingView Setup Guide</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Step-by-step screenshots to set up your own P&amp;F chart and SSS indicator exactly as shown in the course.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Bonus — Practice Worksheets</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>Hand-charting worksheets so you understand P&amp;F construction before relying on any automated tool.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Bonus — Stock Scanner Link</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>A ready-to-use scanner link to help you shortlist candidates faster instead of screening the whole Nifty 500 by hand.</p></div>
+        </div>
+        <div class="curr-item">
+          <button class="curr-question" onclick="toggleCurr(this)">
+            <span>Bonus — Live Q&amp;A Access</span>
+            <span class="curr-icon">+</span>
+          </button>
+          <div class="curr-answer"><p>A space to ask questions directly and get them answered, rather than working through the material entirely alone.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fit">
+  <div class="wrap">
+    <div class="section-tag">// Fit check</div>
+    <h2 class="section-title">Who this is actually for</h2>
+    <div class="fit-grid">
+      <div class="fit-col yes">
+        <h4>This is for you if</h4>
+        <ul>
+          <li>You want a rule-based process, not a hot-tip group</li>
+          <li>You can hold a position for weeks, not minutes</li>
+          <li>You're willing to wait for a confirmed weekly close</li>
+          <li>You want to understand the chart, not just copy signals</li>
+        </ul>
+      </div>
+      <div class="fit-col no">
+        <h4>This isn't for you if</h4>
+        <ul>
+          <li>You're looking for intraday or F&amp;O tips</li>
+          <li>You want guaranteed returns — no method offers that</li>
+          <li>You're not willing to do the screening work weekly</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="insights">
+  <div class="wrap">
+    <div class="section-tag">// From the blog</div>
+    <h2 class="section-title">Insights</h2>
+    <p class="section-intro">Notes on personal finance, market structure, and rule-based trading — written for people building wealth alongside a day job, not chasing tips.</p>
+    <div class="insights-grid">
+      <div class="insight-card" onclick="toggleArticle('article1', this)">
+        <span class="insight-tag mono">Personal Finance</span>
+        <h4>5 Personal Finance Habits Every Nifty Swing Trader Should Have</h4>
+        <p>Trading well and managing money well are different skills — here's where most traders leave money on the table outside the chart.</p>
+        <span class="insight-read mono">Read article →</span>
+      </div>
+      <div class="insight-card" onclick="toggleArticle('article2', this)">
+        <span class="insight-tag mono">Personal Finance</span>
+        <h4>Emergency Fund 101: How Much Should You Actually Keep in Cash</h4>
+        <p>Too little and one bad month wrecks your plan. Too much and inflation quietly eats it. Here's how to find the right number.</p>
+        <span class="insight-read mono">Read article →</span>
+      </div>
+      <div class="insight-card" onclick="toggleArticle('article3', this)">
+        <span class="insight-tag mono">Investing</span>
+        <h4>SIP vs Lump Sum: When Each Actually Makes Sense</h4>
+        <p>It's not a rivalry — it's a question of what money you have and how it arrived. Here's how to decide without the debate noise.</p>
+        <span class="insight-read mono">Read article →</span>
+      </div>
+      <div class="insight-card" onclick="toggleArticle('article4', this)">
+        <span class="insight-tag mono">Credit</span>
+        <h4>Your CIBIL Score Explained: Why It Matters Beyond Loans</h4>
+        <p>It's not just about getting a loan approved — your score quietly follows you into credit cards, rentals, and interest rates.</p>
+        <span class="insight-read mono">Read article →</span>
+      </div>
+      <div class="insight-card" onclick="toggleArticle('article5', this)">
+        <span class="insight-tag mono">Tax Planning</span>
+        <h4>Section 80C Options Compared: ELSS, PPF, and More</h4>
+        <p>Same ₹1.5 lakh limit, very different lock-ins and returns. Here's how the common choices actually stack up against each other.</p>
+        <span class="insight-read mono">Read article →</span>
+      </div>
+      <div class="insight-card" onclick="toggleArticle('article6', this)">
+        <span class="insight-tag mono">Debt</span>
+        <h4>The Real Cost of Credit Card Debt in India</h4>
+        <p>36-48% annual interest is common — and the minimum-payment trap can quietly stretch a small bill into years of debt.</p>
+        <span class="insight-read mono">Read article →</span>
+      </div>
+    </div>
+
+    <div class="article-full" id="article1">
+      <h3>5 Personal Finance Habits Every Nifty Swing Trader Should Have</h3>
+      <p>Most traders spend all their attention on entries and exits, and almost none on what happens to the money before it reaches the market and after it leaves. That's backwards. A mediocre trading system with disciplined money habits around it usually outperforms a great system with sloppy financial habits around it.</p>
+      <p>If you're swing trading the Nifty 500 on a weekly timeframe, here are five habits worth building outside the chart.</p>
+
+      <h4>1. Trade with money you won't need for at least two years</h4>
+      <p>Weekly swing positions can stay open for several weeks or months. If a chunk of that capital is actually your emergency fund or next year's school fees in disguise, you'll exit trades early out of anxiety, not because the structure broke down. Keep trading capital separate, and keep it capital you can genuinely leave alone.</p>
+
+      <h4>2. Size positions before you fall in love with the setup</h4>
+      <p>Decide your per-trade risk — a fixed percentage of capital, not a fixed rupee amount you feel like risking that day — before you're staring at a chart that looks perfect. Conviction is exactly when position sizing discipline breaks down for most traders.</p>
+
+      <h4>3. Separate "trading income" from "living expenses" mentally</h4>
+      <p>If you're profitable, resist the urge to treat every green week as spendable income. Building a habit of moving a fixed portion of profits into a separate account — long-term investments, a repair fund, anything not tied to the market — protects you from the natural pull to scale up spending the moment results improve.</p>
+
+      <h4>4. Track your real costs, not just your P&amp;L</h4>
+      <p>Brokerage, STT, exchange charges, and slippage quietly eat into weekly swing returns more than most traders realize, especially at smaller position sizes. Once a quarter, add these up separately from your raw profit and loss. If costs are eating a large share of your gains, that's a sizing or frequency problem, not a charting problem.</p>
+
+      <h4>5. Keep your trading identity and your net worth separate</h4>
+      <p>Your portfolio isn't just your trading account. Insurance, an emergency fund, and long-term investments outside the market you actively trade all matter more to your actual financial security than any single week's signals. A rule-based system like Point &amp; Figure with a Structural Strength Score helps you stay disciplined in the market — it can't substitute for a financial plan around it.</p>
+
+      <div class="article-callout">
+        <p>If the structural side of this — reading Point &amp; Figure charts and screening the Nifty 500 on confirmed weekly closes — is the part you want to get right, that's exactly what the <a href="#course">P&amp;F charting course</a> walks through step by step.</p>
+      </div>
+
+      <p>None of this replaces professional financial advice for your specific situation — for tax planning, insurance needs, or overall portfolio structure, talk to a qualified financial planner. But the five habits above cost nothing to start and compound quietly in the background while your trading system does its job.</p>
+    </div>
+
+    <div class="article-full" id="article2">
+      <h3>Emergency Fund 101: How Much Should You Actually Keep in Cash</h3>
+      <p>The standard advice is "3 to 6 months of expenses." That's a reasonable starting point, but it's not the same for everyone, and getting it wrong in either direction has a real cost.</p>
+
+      <h4>Why the range exists</h4>
+      <p>Someone with a stable salaried job, dual income in the household, and no dependents can often get away with closer to 3 months. Someone with irregular income — freelancers, business owners, or traders whose monthly cash flow genuinely varies — is better served by 6 to 9 months. The point of the fund is to cover the gap between "income stopped" and "income resumed," and that gap is simply longer and less predictable for irregular earners.</p>
+
+      <h4>Where it should sit</h4>
+      <p>This money's job is to be there when you need it, not to grow. A sweep-in fixed deposit or a liquid mutual fund are the usual choices — both give you same-day or next-day access without the volatility of equity. Keeping an emergency fund in stocks defeats its purpose: the one time you're likely to need it is often when markets are also under stress.</p>
+
+      <h4>The two mistakes that undo it</h4>
+      <p>The first is keeping too little — treating a credit card limit as a substitute for real savings, which works until it doesn't. The second, less talked about, is keeping too much idle cash and calling it an emergency fund when really it's just uninvested money losing value to inflation every year. Once you've hit your target number, the excess belongs in longer-term investments, not sitting there for comfort.</p>
+
+      <h4>A practical way to build it</h4>
+      <p>If 6 months of expenses feels far away, don't wait to start investing until it's fully built. Split new savings — a portion toward the emergency fund until it's complete, the rest toward your regular investment plan. An emergency fund is meant to protect your other financial goals, not delay them indefinitely.</p>
+    </div>
+
+    <div class="article-full" id="article3">
+      <h3>SIP vs Lump Sum: When Each Actually Makes Sense</h3>
+      <p>This gets debated online as if one is universally better. In practice, the right choice depends on where the money came from and how you're likely to behave once it's invested — not on which one wins in backtests.</p>
+
+      <h4>What each actually does</h4>
+      <p>A SIP invests a fixed amount at regular intervals, averaging your purchase price across market ups and downs over time. A lump sum puts everything to work on day one. Mathematically, in a market that trends upward over the long run, lump sum tends to outperform SIP simply because more money is invested for longer. But that comparison assumes you'd have actually stayed invested through the volatility — which is where the real-world answer gets more interesting.</p>
+
+      <h4>When SIP is the better fit</h4>
+      <p>If the money is your regular monthly savings — income you haven't received yet — SIP is the only real option, and that's fine. It also suits anyone who knows they'd panic-sell a lump sum after a 15% drop. The averaging effect isn't really about beating the market; it's about removing the temptation to time it.</p>
+
+      <h4>When lump sum is the better fit</h4>
+      <p>If you receive a windfall — a bonus, matured FD, inheritance, or sale proceeds — sitting on it in a savings account "waiting for the right time" often costs more in lost growth than any short-term dip would. If your goal horizon is long (7+ years) and you're genuinely comfortable holding through volatility, deploying it as a lump sum, or in 3-4 tranches over a few months if it eases your nerves, usually beats parking it entirely.</p>
+
+      <h4>The honest middle ground</h4>
+      <p>Many people do both — a lump sum for windfalls, an ongoing SIP for regular savings. The "SIP vs lump sum" framing suggests you have to pick one philosophy forever. You don't; the money's source should decide the method, not the other way round.</p>
+    </div>
+
+    <div class="article-full" id="article4">
+      <h3>Your CIBIL Score Explained: Why It Matters Beyond Loans</h3>
+      <p>Most people only think about their credit score when they're applying for a loan. By then, it's often too late to fix anything quickly — the habits that built the score took months or years to form.</p>
+
+      <h4>What the number actually means</h4>
+      <p>CIBIL scores in India range from 300 to 900. Above 750 is generally considered good and gets you the better interest rate tiers; below 650 usually means higher rates or rejected applications outright. The gap between a 650 and a 780 on a home loan can mean lakhs of rupees in extra interest paid over the loan's lifetime.</p>
+
+      <h4>What actually moves the score</h4>
+      <p>Payment history carries the most weight — a single missed credit card or EMI payment can drop your score noticeably, and it takes months of on-time payments to recover. Credit utilization is next: using more than 30% of your total available credit limit regularly signals risk to lenders, even if you pay it off in full every month. The length of your credit history, the mix of credit types you hold, and how often you apply for new credit all play smaller roles.</p>
+
+      <h4>Where it quietly follows you</h4>
+      <p>Beyond loans, a poor score can affect credit card approvals and limits, the security deposit some landlords ask for, and in a few cases, even employment screening for finance-sector roles. It's a number that sits in the background of far more decisions than people expect.</p>
+
+      <h4>Simple habits that protect it</h4>
+      <p>Pay the full statement amount, not just the minimum due — carrying a balance doesn't help your score, it just costs you 36%+ annual interest. Don't close your oldest credit card even if you stop using it regularly, since it contributes to your credit history length. And check your report at least once a year through CIBIL or another credit bureau — errors do happen, and they don't fix themselves.</p>
+    </div>
+
+    <div class="article-full" id="article5">
+      <h3>Section 80C Options Compared: ELSS, PPF, and More</h3>
+      <p>Section 80C lets you deduct up to ₹1.5 lakh a year from your taxable income across a range of instruments. The limit is shared across all of them combined, not per instrument — so which ones you pick into matters more than people realize.</p>
+
+      <h4>ELSS (Equity Linked Savings Scheme)</h4>
+      <p>The shortest lock-in among all 80C options at 3 years. Returns are market-linked through equity mutual funds, so they can be the highest of the group over the long run, but they carry market risk and gains above ₹1.25 lakh a year are taxed under long-term capital gains rules.</p>
+
+      <h4>PPF (Public Provident Fund)</h4>
+      <p>Government-backed with a 15-year lock-in (partial withdrawals allowed from year 7). Interest is announced quarterly by the government and is entirely tax-free — principal, interest, and maturity amount all fall under the EEE (Exempt-Exempt-Exempt) category. Lower returns than equity historically, but zero market risk.</p>
+
+      <h4>Tax-saving Fixed Deposits &amp; NSC</h4>
+      <p>A 5-year lock-in with fixed, predictable returns. Safe, but the interest earned is fully taxable at your income slab, which quietly reduces the real benefit compared to PPF's tax-free interest.</p>
+
+      <h4>Life insurance premiums</h4>
+      <p>Premiums for term or endowment policies also qualify under 80C. The common mistake here is buying an expensive endowment or ULIP policy mainly to "use up" the 80C limit — insurance and investment are different jobs, and mixing them usually means you overpay for underwhelming cover and underwhelming returns at once.</p>
+
+      <h4>How to actually choose</h4>
+      <p>If you have 3+ years before you'd need the money and can handle market movement, ELSS typically makes the most sense for the growth portion. PPF works well as the safe, long-horizon anchor of your 80C allocation. Keep insurance premiums to what you need for actual life cover — a separate term plan, not a savings-linked policy — and let the rest of your 80C limit go toward instruments picked for their own merit, not their tax benefit alone.</p>
+    </div>
+
+    <div class="article-full" id="article6">
+      <h3>The Real Cost of Credit Card Debt in India</h3>
+      <p>Credit cards are a convenience tool that quietly turns into one of the most expensive forms of borrowing available if you don't pay the full bill every cycle. The interest rates involved are easy to underestimate because they're rarely stated as clearly as a loan's.</p>
+
+      <h4>The actual interest rate</h4>
+      <p>Most Indian credit cards charge between 36% and 48% annually on any carried balance — far higher than personal loans, and nowhere close to what any legitimate investment reliably returns. If you're paying 3-4% "monthly interest," that's the number being quoted, and it compounds.</p>
+
+      <h4>The minimum-payment trap</h4>
+      <p>Paying only the minimum due (often 5% of the outstanding bill) feels manageable, but it's designed to keep you in debt for a long time. On a ₹50,000 bill, paying only the minimum each month while continuing to use the card can stretch repayment into years, with the interest paid eventually exceeding the original amount spent.</p>
+
+      <h4>How the debt actually grows</h4>
+      <p>Interest is typically calculated daily on the outstanding balance, and new purchases often stop earning any interest-free period once you're carrying a balance — meaning every new swipe starts accruing interest immediately, not after the usual grace period. This is why a manageable bill can snowball quickly.</p>
+
+      <h4>Getting out of it</h4>
+      <p>Two common approaches: the "avalanche" method pays off the highest-interest debt first, saving the most money overall. The "snowball" method pays off the smallest balance first for a quicker psychological win, then rolls that payment into the next. Either beats doing nothing. If the balance is large, a personal loan or balance transfer at a much lower interest rate to pay off the card, followed by disciplined repayment, is often cheaper than letting it sit on the card.</p>
+
+      <h4>The habit that actually prevents it</h4>
+      <p>Treat a credit card strictly as a payment method, not a credit line — spend only what you could pay in cash today, and clear the full statement amount every single cycle. The rewards and cashback are only a genuine benefit if you never pay interest to get them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="facts">
+  <div class="wrap">
+    <div class="section-tag">// Worth knowing</div>
+    <h2 class="section-title">Quick facts &amp; money tips</h2>
+    <p class="section-intro">Bite-sized, practical knowledge — the kind of thing worth knowing before you make your next financial decision.</p>
+    <div class="facts-grid">
+      <div class="fact-card"><span class="fact-num mono">01</span><h5>The Rule of 72</h5><p>Divide 72 by your expected annual return to estimate how many years it takes your money to double. At 12% returns, that's roughly 6 years.</p></div>
+      <div class="fact-card"><span class="fact-num mono">02</span><h5>Cash loses value quietly</h5><p>Money sitting idle in a savings account earning 3-4% is losing real purchasing power if inflation runs at 5-6% — even though the number on screen never goes down.</p></div>
+      <div class="fact-card"><span class="fact-num mono">03</span><h5>NPS has an extra deduction</h5><p>Beyond the ₹1.5 lakh under 80C, the National Pension System offers an additional ₹50,000 deduction under Section 80CCD(1B) — often overlooked.</p></div>
+      <div class="fact-card"><span class="fact-num mono">04</span><h5>ELSS has the shortest 80C lock-in</h5><p>At 3 years, ELSS funds lock in your money for less time than PPF (15 years), NSC, or tax-saving FDs (5 years) — while still qualifying for the same deduction.</p></div>
+      <div class="fact-card"><span class="fact-num mono">05</span><h5>Term insurance is far cheaper than it seems</h5><p>A healthy 30-year-old can often get ₹1 crore of pure life cover for a fraction of what an equivalent endowment or ULIP policy premium would cost.</p></div>
+      <div class="fact-card"><span class="fact-num mono">06</span><h5>Employer health cover ends with the job</h5><p>Relying solely on employer-provided health insurance leaves a gap the moment you switch jobs or lose one — a personal policy keeps cover continuous.</p></div>
+      <div class="fact-card"><span class="fact-num mono">07</span><h5>Nominal returns can be misleading</h5><p>A "12% return" only means something after you subtract inflation. Always think in real (inflation-adjusted) terms when comparing long-term growth.</p></div>
+      <div class="fact-card"><span class="fact-num mono">08</span><h5>Diversification isn't just risk reduction</h5><p>Spreading across asset classes that don't move together can reduce your portfolio's volatility without necessarily reducing its expected long-term return.</p></div>
+      <div class="fact-card"><span class="fact-num mono">09</span><h5>Expense ratios compound too</h5><p>A 1% difference in a mutual fund's expense ratio can cost you lakhs over 20-30 years — it's deducted from your returns every single year, not once.</p></div>
+      <div class="fact-card"><span class="fact-num mono">10</span><h5>FD interest is fully taxable</h5><p>Unlike some equity gains, fixed deposit interest is added entirely to your income and taxed at your slab rate — there's no indexation benefit.</p></div>
+      <div class="fact-card"><span class="fact-num mono">11</span><h5>Not all debt is equal</h5><p>Debt that funds an appreciating asset or income (like a reasonable home loan) behaves very differently from debt that funds consumption (like credit card spending).</p></div>
+      <div class="fact-card"><span class="fact-num mono">12</span><h5>Rebalancing keeps your risk in check</h5><p>If equities rally hard, your portfolio can drift from 60% equity to 75% without you doing anything — an annual rebalance brings it back to your original plan.</p></div>
+      <div class="fact-card"><span class="fact-num mono">13</span><h5>The 50-30-20 rule</h5><p>A simple starting budget: 50% of income to needs, 30% to wants, 20% to savings and debt repayment. Not perfect for everyone, but a solid default.</p></div>
+      <div class="fact-card"><span class="fact-num mono">14</span><h5>Starting early beats investing more, later</h5><p>Someone investing ₹5,000/month from age 25 can end up ahead of someone investing ₹10,000/month starting at age 35 — time in the market matters more than most people assume.</p></div>
+      <div class="fact-card"><span class="fact-num mono">15</span><h5>Emergency funds belong in boring places</h5><p>Liquid funds or sweep-in FDs, not equities — the point is access when you need it, not growth while you wait.</p></div>
+      <div class="fact-card"><span class="fact-num mono">16</span><h5>Gold's real job is being a hedge</h5><p>Gold has historically held up during equity market stress, which makes it a useful diversifier — but it isn't designed to be your primary growth asset.</p></div>
+      <div class="fact-card"><span class="fact-num mono">17</span><h5>Unclaimed investments are a real problem</h5><p>Thousands of crores sit unclaimed in Indian bank accounts, insurance policies, and mutual funds due to missing or outdated nominee details. Update yours after any major life change.</p></div>
+      <div class="fact-card"><span class="fact-num mono">18</span><h5>SWPs can be more tax-efficient than dividends</h5><p>A Systematic Withdrawal Plan from a mutual fund can be structured more tax-efficiently than relying on dividend payouts for regular income — worth comparing before you decide.</p></div>
+      <div class="fact-card"><span class="fact-num mono">19</span><h5>Keep credit utilization under 30%</h5><p>Regularly using more than 30% of your total credit limit — even if you pay in full — can quietly drag your credit score down over time.</p></div>
+      <div class="fact-card"><span class="fact-num mono">20</span><h5>The "latte factor" is real, but not magic</h5><p>Small recurring expenses add up when invested instead of spent — but the bigger wins usually come from fixing large recurring costs, not just daily coffee.</p></div>
+    </div>
+    <p class="disclaimer" style="margin-top:24px;">General information for educational purposes, not personalized financial advice. Tax rules and limits change — verify current figures before acting, and consult a qualified financial or tax advisor for your specific situation.</p>
+  </div>
+</section>
+
+<section id="calculators">
+  <div class="wrap">
+    <div class="section-tag">// Free tools</div>
+    <h2 class="section-title">SIP, Lumpsum &amp; SWP Calculator</h2>
+    <p class="section-intro">Plan your investments and withdrawals before you commit real money. Adjust the sliders and see results update instantly.</p>
+
+    <div class="calc-tabs">
+      <button class="calc-tab-btn active" data-calc="sip">SIP</button>
+      <button class="calc-tab-btn" data-calc="lumpsum">Lumpsum</button>
+      <button class="calc-tab-btn" data-calc="swp">SWP</button>
+    </div>
+
+    <div class="calc-panel active" id="calc-sip">
+      <div class="calc-grid">
+        <div>
+          <div class="calc-field">
+            <label>Monthly investment <span class="val mono" id="sipAmountVal">₹5,000</span></label>
+            <input type="range" id="sipAmount" min="500" max="200000" step="500" value="5000">
+          </div>
+          <div class="calc-field">
+            <label>Expected annual return <span class="val mono" id="sipReturnVal">12%</span></label>
+            <input type="range" id="sipReturn" min="1" max="30" step="0.5" value="12">
+          </div>
+          <div class="calc-field">
+            <label>Investment period <span class="val mono" id="sipYearsVal">10 yrs</span></label>
+            <input type="range" id="sipYears" min="1" max="40" step="1" value="10">
+          </div>
+        </div>
+        <div class="calc-result">
+          <div class="mono">Projected result</div>
+          <div class="calc-result-row"><span>Total invested</span><span class="amount" id="sipInvested">₹—</span></div>
+          <div class="calc-result-row"><span>Estimated returns</span><span class="amount" id="sipGains">₹—</span></div>
+          <div class="calc-result-row total"><span>Maturity value</span><span class="amount" id="sipTotal">₹—</span></div>
+          <p class="calc-note">Estimate only. Actual market returns vary and are never guaranteed.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc-panel" id="calc-lumpsum">
+      <div class="calc-grid">
+        <div>
+          <div class="calc-field">
+            <label>Lumpsum amount <span class="val mono" id="lpAmountVal">₹1,00,000</span></label>
+            <input type="range" id="lpAmount" min="1000" max="10000000" step="1000" value="100000">
+          </div>
+          <div class="calc-field">
+            <label>Expected annual return <span class="val mono" id="lpReturnVal">12%</span></label>
+            <input type="range" id="lpReturn" min="1" max="30" step="0.5" value="12">
+          </div>
+          <div class="calc-field">
+            <label>Investment period <span class="val mono" id="lpYearsVal">10 yrs</span></label>
+            <input type="range" id="lpYears" min="1" max="40" step="1" value="10">
+          </div>
+        </div>
+        <div class="calc-result">
+          <div class="mono">Projected result</div>
+          <div class="calc-result-row"><span>Amount invested</span><span class="amount" id="lpInvested">₹—</span></div>
+          <div class="calc-result-row"><span>Estimated returns</span><span class="amount" id="lpGains">₹—</span></div>
+          <div class="calc-result-row total"><span>Maturity value</span><span class="amount" id="lpTotal">₹—</span></div>
+          <p class="calc-note">Estimate only. Actual market returns vary and are never guaranteed.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc-panel" id="calc-swp">
+      <div class="calc-grid">
+        <div>
+          <div class="calc-field">
+            <label>Initial investment <span class="val mono" id="swpAmountVal">₹10,00,000</span></label>
+            <input type="range" id="swpAmount" min="10000" max="50000000" step="10000" value="1000000">
+          </div>
+          <div class="calc-field">
+            <label>Monthly withdrawal <span class="val mono" id="swpWithdrawVal">₹8,000</span></label>
+            <input type="range" id="swpWithdraw" min="500" max="500000" step="500" value="8000">
+          </div>
+          <div class="calc-field">
+            <label>Expected annual return <span class="val mono" id="swpReturnVal">10%</span></label>
+            <input type="range" id="swpReturn" min="1" max="25" step="0.5" value="10">
+          </div>
+          <div class="calc-field">
+            <label>Withdrawal period <span class="val mono" id="swpYearsVal">15 yrs</span></label>
+            <input type="range" id="swpYears" min="1" max="40" step="1" value="15">
+          </div>
+        </div>
+        <div class="calc-result">
+          <div class="mono">Projected result</div>
+          <div class="calc-result-row"><span>Total withdrawn</span><span class="amount" id="swpWithdrawn">₹—</span></div>
+          <div class="calc-result-row total"><span>Balance remaining</span><span class="amount" id="swpBalance">₹—</span></div>
+          <div id="swpWarningBox"></div>
+          <p class="calc-note">Simulated month by month at a constant rate. Real returns fluctuate.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="disclaimer" style="margin-top:24px;">These are estimates for planning purposes only, not a guarantee of returns. Market-linked investments are subject to risk.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-tag">// Common questions</div>
+    <h2 class="section-title">FAQ</h2>
+    <p class="section-intro">Straight answers to what people usually ask before joining.</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Do you give buy or sell recommendations?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. I am not a SEBI-registered Investment Adviser or Research Analyst. This is education only — you're learning to read Point &amp; Figure charts and the Structural Strength Score system so you can screen and decide for yourself. Nothing here is a recommendation to buy or sell any specific stock.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>I'm a complete beginner. Can I still take the course?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. The course starts from Point &amp; Figure basics — box size, reversals, and how columns form — before moving into the weekly screening workflow. No prior charting experience is assumed.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Is this suitable for intraday or F&amp;O trading?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No. The method is built specifically for weekly swing trading, with signals confirmed only on Friday's close. If you're looking for intraday or options strategies, this isn't the right fit.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>How much time does this take each week?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>The screening workflow is designed to run once a week, after Friday's close — not something you need to watch daily. Most students spend an hour or two reviewing charts over the weekend.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>What exactly do I get after enrolling?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>The full lesson book, a quick-reference cheat sheet, practice worksheets, and a step-by-step TradingView setup guide — delivered by email within 24 hours of payment, with lifetime access to updates. If you don't already have a trading and demat account, I'll also help you get one set up.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Do you offer a refund if it's not for me?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Reach out directly at <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a> before purchasing if you're unsure — happy to answer questions upfront so you know exactly what you're getting.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Can I use this method outside the Nifty 500?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>The screening workflow taught in the course is built around the Nifty 500 universe, but Point &amp; Figure charting itself is a general technique — once you understand it, you can apply it to any liquid stock or index you follow.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-tag" style="color:var(--gold-soft); text-align:center;">// Get in touch</div>
+    <h2 class="section-title">Questions about the course or the method?</h2>
+    <p class="section-intro">Send a note and I'll get back to you directly — no bots, no auto-drip sequence.</p>
+    <p class="direct-email">Or email me directly at <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a></p>
+    <form class="contact-form" id="enrollForm" action="https://formspree.io/f/mqevwdoo" method="POST">
+      <input type="hidden" name="_subject" value="New enquiry from Shivashankar site">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <textarea rows="4" name="message" placeholder="What would you like to know?" required></textarea>
+      <button type="submit">Send message</button>
+    </form>
+    <p class="form-note" id="formNote">Messages come straight to your inbox.</p>
+  </div>
+</section>
+
+<p class="disclaimer">I am not a SEBI-registered Investment Adviser or Research Analyst. Educational content only. Nothing on this site is investment advice or a recommendation to buy or sell any security. Trading in equities carries risk of loss; past performance of any method does not guarantee future results. Please do your own research or consult a SEBI-registered investment adviser before trading.</p>
+
+<!-- Floating Ask a Question button -->
+<div class="float-ask" id="floatAsk">
+  <div class="float-ask-menu" id="floatAskMenu">
+    <a href="#contact" class="float-ask-item" onclick="document.getElementById('floatAskMenu').classList.remove('open')">
+      <span class="float-ask-icon">✉</span> Send a message
+    </a>
+    <a href="mailto:learnpnf.shiva@gmail.com" class="float-ask-item">
+      <span class="float-ask-icon">@</span> Email directly
+    </a>
+  </div>
+  <button class="float-ask-btn" onclick="document.getElementById('floatAskMenu').classList.toggle('open')" aria-label="Ask a question">
+    <span class="float-ask-btn-icon">?</span>
+  </button>
+</div>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>© <span id="year"></span> Shivashankar. All rights reserved.</div>
+    <div>
+      <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a> · Chennai, India ·
+      <a href="#" onclick="document.getElementById('privacyModal').classList.add('open'); return false;">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Privacy Policy Modal -->
+<div class="privacy-modal" id="privacyModal">
+  <div class="privacy-modal-inner">
+    <button class="privacy-close" onclick="document.getElementById('privacyModal').classList.remove('open')" aria-label="Close">✕</button>
+    <h2>Privacy Policy</h2>
+    <p class="privacy-updated">Last updated: July 2026</p>
+
+    <h4>Who this policy covers</h4>
+    <p>This policy explains how Shivashankar ("I", "me") collects, uses, and protects information from visitors to this website.</p>
+
+    <h4>What information is collected</h4>
+    <p>When you use the contact form, I collect the name, email address, and message you provide. When you enroll in the course, payment is processed securely by Razorpay, which collects the billing details needed to complete your transaction — I do not see or store your card, UPI, or bank details directly; Razorpay handles this under its own security standards.</p>
+
+    <h4>How this information is used</h4>
+    <p>Information submitted through the contact form is used only to respond to your enquiry. Information collected during course enrollment is used to deliver the course materials to you and to communicate about your purchase. I do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
+
+    <h4>Third-party services used on this site</h4>
+    <p>This site uses Formspree to process contact form submissions, Razorpay to process payments, and Google Fonts to load website typography. Each of these services may process limited technical data (such as IP address) as part of standard web delivery — please refer to their respective privacy policies for details.</p>
+
+    <h4>Cookies</h4>
+    <p>This site does not use tracking or advertising cookies. Standard technical cookies may be set by third-party services listed above as part of their normal operation.</p>
+
+    <h4>Data retention</h4>
+    <p>Contact form submissions and enrollment records are retained only as long as necessary to respond to enquiries, deliver course materials, and maintain basic business records.</p>
+
+    <h4>Your rights</h4>
+    <p>You can request access to, correction of, or deletion of any personal information you've shared by emailing <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a>.</p>
+
+    <h4>Changes to this policy</h4>
+    <p>This policy may be updated from time to time. Any changes will be reflected on this page with an updated "last updated" date.</p>
+
+    <h4>Contact</h4>
+    <p>Questions about this policy can be sent to <a href="mailto:learnpnf.shiva@gmail.com">learnpnf.shiva@gmail.com</a>.</p>
+  </div>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Submit the enquiry form to Formspree via AJAX so we can show a real
+  // success/error state without leaving the page.
+  (function(){
+    var form = document.getElementById('enrollForm');
+    var note = document.getElementById('formNote');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var btn = form.querySelector('button');
+      var originalLabel = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function(response){
+        if (response.ok) {
+          btn.textContent = 'Sent — I\'ll reply soon';
+          note.textContent = 'Thanks — your message is on its way.';
+          form.reset();
+        } else {
+          throw new Error('Form submission failed');
+        }
+      }).catch(function(){
+        btn.disabled = false;
+        btn.textContent = originalLabel;
+        note.textContent = 'Something went wrong sending that. Please email directly instead.';
+      });
+    });
+  })();
+
+  // Generate ambient Point & Figure field for hero background
+  (function(){
+    var field = document.getElementById('pfField');
+    var cols = 24, rows = 14;
+    var html = '';
+    for (var c = 0; c < cols; c++){
+      // each column is either X's climbing or O's falling, like a real P&F chart
+      var isX = Math.random() > 0.45;
+      var height = 3 + Math.floor(Math.random() * 7);
+      var startRow = Math.floor(Math.random() * (rows - height));
+      for (var r = 0; r < rows; r++){
+        if (r >= startRow && r < startRow + height){
+          html += '<div class="' + (isX ? 'pf-x' : 'pf-o') + '">' + (isX ? 'X' : 'O') + '</div>';
+        } else {
+          html += '<div></div>';
+        }
+      }
+    }
+    field.style.gridTemplateRows = 'repeat(' + rows + ', 26px)';
+    field.style.gridAutoFlow = 'column';
+    field.innerHTML = html;
+  })();
+
+  // ---- Calculators ----
+  function inr(num){ return '₹' + Math.round(num).toLocaleString('en-IN'); }
+
+  function toggleFaq(btn){
+    var item = btn.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+
+  function toggleCurr(btn){
+    var item = btn.closest('.curr-item');
+    item.classList.toggle('open');
+  }
+
+  function toggleArticle(id, cardEl){
+    var target = document.getElementById(id);
+    var wasOpen = target.classList.contains('open');
+    document.querySelectorAll('.article-full.open').forEach(function(el){ el.classList.remove('open'); });
+    document.querySelectorAll('.insight-card .insight-read').forEach(function(el){ el.textContent = 'Read article →'; });
+    if (!wasOpen){
+      target.classList.add('open');
+      cardEl.querySelector('.insight-read').textContent = 'Hide article ↑';
+      target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  document.querySelectorAll('.calc-tab-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.calc-tab-btn').forEach(function(b){ b.classList.remove('active'); });
+      document.querySelectorAll('.calc-panel').forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById('calc-' + btn.dataset.calc).classList.add('active');
+    });
+  });
+
+  function calcSIP(){
+    var P = parseFloat(document.getElementById('sipAmount').value) || 0;
+    var annualReturn = parseFloat(document.getElementById('sipReturn').value) || 0;
+    var years = parseFloat(document.getElementById('sipYears').value) || 0;
+    var n = years * 12;
+    var i = annualReturn / 100 / 12;
+    var fv = i === 0 ? P * n : P * ((Math.pow(1 + i, n) - 1) / i) * (1 + i);
+    var invested = P * n;
+    document.getElementById('sipAmountVal').textContent = inr(P);
+    document.getElementById('sipReturnVal').textContent = annualReturn + '%';
+    document.getElementById('sipYearsVal').textContent = years + ' yrs';
+    document.getElementById('sipInvested').textContent = inr(invested);
+    document.getElementById('sipGains').textContent = inr(fv - invested);
+    document.getElementById('sipTotal').textContent = inr(fv);
+  }
+  ['sipAmount','sipReturn','sipYears'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', calcSIP);
+  });
+  calcSIP();
+
+  function calcLumpsum(){
+    var P = parseFloat(document.getElementById('lpAmount').value) || 0;
+    var annualReturn = parseFloat(document.getElementById('lpReturn').value) || 0;
+    var years = parseFloat(document.getElementById('lpYears').value) || 0;
+    var fv = P * Math.pow(1 + annualReturn / 100, years);
+    document.getElementById('lpAmountVal').textContent = inr(P);
+    document.getElementById('lpReturnVal').textContent = annualReturn + '%';
+    document.getElementById('lpYearsVal').textContent = years + ' yrs';
+    document.getElementById('lpInvested').textContent = inr(P);
+    document.getElementById('lpGains').textContent = inr(fv - P);
+    document.getElementById('lpTotal').textContent = inr(fv);
+  }
+  ['lpAmount','lpReturn','lpYears'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', calcLumpsum);
+  });
+  calcLumpsum();
+
+  function calcSWP(){
+    var P = parseFloat(document.getElementById('swpAmount').value) || 0;
+    var W = parseFloat(document.getElementById('swpWithdraw').value) || 0;
+    var annualReturn = parseFloat(document.getElementById('swpReturn').value) || 0;
+    var years = parseFloat(document.getElementById('swpYears').value) || 0;
+    var n = years * 12;
+    var i = annualReturn / 100 / 12;
+    var balance = P, totalWithdrawn = 0, depletedAt = null;
+    for (var m = 1; m <= n; m++){
+      balance = balance * (1 + i);
+      if (balance <= 0){ depletedAt = m; balance = 0; break; }
+      balance -= W;
+      totalWithdrawn += W;
+      if (balance <= 0){ depletedAt = m; balance = 0; break; }
+    }
+    document.getElementById('swpAmountVal').textContent = inr(P);
+    document.getElementById('swpWithdrawVal').textContent = inr(W);
+    document.getElementById('swpReturnVal').textContent = annualReturn + '%';
+    document.getElementById('swpYearsVal').textContent = years + ' yrs';
+    document.getElementById('swpWithdrawn').textContent = inr(totalWithdrawn);
+    document.getElementById('swpBalance').textContent = inr(balance);
+    var warningBox = document.getElementById('swpWarningBox');
+    if (depletedAt){
+      var depletedYears = (depletedAt / 12).toFixed(1);
+      warningBox.innerHTML = '<div class="swp-warning">At this withdrawal rate, the balance runs out after roughly ' + depletedYears + ' years — before your ' + years + '-year period ends.</div>';
+    } else {
+      warningBox.innerHTML = '';
+    }
+  }
+  ['swpAmount','swpWithdraw','swpReturn','swpYears'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', calcSWP);
+  });
+  calcSWP();
+
+</script>
+
+</body>
+</html>
